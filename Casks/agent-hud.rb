@@ -1,9 +1,9 @@
 cask "agent-hud" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.7.7"
-  sha256 arm:   "55e7c80c8e2c5554faac404877d2f10592ded179b3e5265e0748d2b8710df1ed",
-         intel: "771975319c36fd4bf4ec91fb4da33eb9db1d6914b94d204550f5aa1a513462ca"
+  version "0.7.8"
+  sha256 arm:   "5dfdb528fb945684d347eba39ed1716dcefe4f730b7b68d1b0896e64fa7596c6",
+         intel: "36777dd8ffae628eb098982d89ac802d465c08b7755089033691e71a3cc02cb0"
 
   url "https://github.com/jazzenchen/agent-hud-open/releases/download/v#{version}/Agent-HUD-#{version}-#{arch}.dmg"
   name "Agent HUD"
